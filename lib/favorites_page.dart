@@ -132,6 +132,7 @@ class FavoritesPage extends StatelessWidget {
                     spacing: 15,
                     children: [
                       Row(
+                    spacing: 15,
                         children: [
                           FavoritesCards(
                             image: "assets/favoritespage_photo1.jpg",
@@ -142,7 +143,6 @@ class FavoritesPage extends StatelessWidget {
                             onFavorite: () {},
                             onAddToCart: () {},
                           ),
-                          Spacer(),
                           FavoritesCards(
                             image: "assets/favoritespage_photo2.jpg",
                             productName: "ZenBook Pro\nUltra i4 M3",
@@ -155,6 +155,7 @@ class FavoritesPage extends StatelessWidget {
                         ],
                       ),
                       Row(
+                    spacing: 15,
                         children: [
                           FavoritesCards(
                             image: "assets/favoritespage_photo3.jpg",
@@ -165,7 +166,6 @@ class FavoritesPage extends StatelessWidget {
                             onFavorite: () {},
                             onAddToCart: () {},
                           ),
-                          Spacer(),
                           FavoritesCards(
                             image: "assets/favoritespage_photo4.jpg",
                             productName: "HyperClick RGB\nWireless Mouse",
@@ -178,6 +178,7 @@ class FavoritesPage extends StatelessWidget {
                         ],
                       ),
                       Row(
+                    spacing: 15,
                         children: [
                           FavoritesCards(
                             image: "assets/favoritespage_photo5.jpg",
@@ -188,7 +189,6 @@ class FavoritesPage extends StatelessWidget {
                             onFavorite: () {},
                             onAddToCart: () {},
                           ),
-                          Spacer(),
                           Row(
                             children: [
                               FavoritesCards(
@@ -221,7 +221,7 @@ class FavoritesPage extends StatelessWidget {
                       SingleChildScrollView(
                         scrollDirection: Axis.horizontal,
                         child: Row(
-                          spacing: 10,
+                          spacing: 15,
                           children: [
                             RecommendedCards(
                               image: "assets/favoritespage_photo7.jpg",

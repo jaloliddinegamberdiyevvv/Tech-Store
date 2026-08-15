@@ -251,7 +251,7 @@ class _HomePageState extends State<HomePage> {
                   CountdownTimerWidget(
                     // Sale tugashiga qolgan vaqt - o'zingiz kerakli qiymatga
                     // almashtirishingiz mumkin (masalan real backend'dan kelishi mumkin)
-                    duration: Duration(hours: 4, minutes: 22, seconds: 57),
+                    duration: Duration(hours: 5, minutes: 00, seconds: 00),
                   ),
                   SizedBox(height: 5),
                   Row(
@@ -283,6 +283,7 @@ class _HomePageState extends State<HomePage> {
                     spacing: 15,
                     children: [
                       Row(
+                        spacing: 15,
                         children: [
                           HomePage_ProductCards(
                             image: "assets/homepage_photo1.jpg",
@@ -294,7 +295,6 @@ class _HomePageState extends State<HomePage> {
                             onFavorite: () {},
                             onAddToCart: () {},
                           ),
-                          Spacer(),
                           HomePage_ProductCards(
                             image: "assets/homapage_photo2.jpg",
                             title: "ZenBook 14\nOLED Ultra-Slim",
@@ -308,6 +308,7 @@ class _HomePageState extends State<HomePage> {
                         ],
                       ),
                       Row(
+                        spacing: 15,
                         children: [
                           HomePage_ProductCards(
                             image: "assets/homapage_photo3.jpg",
@@ -319,7 +320,6 @@ class _HomePageState extends State<HomePage> {
                             onFavorite: () {},
                             onAddToCart: () {},
                           ),
-                          Spacer(),
                           HomePage_ProductCards(
                             image: "assets/homapage_photo4.jpg",
                             title: "Watch Series 8\nTitanium Edition",

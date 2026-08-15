@@ -86,13 +86,14 @@ class CategoriesPage extends StatelessWidget {
                     spacing: 15,
                     children: [
                       Row(
+                        spacing: 15,
                         children: [
                           CategoriesPageProductCards(
                             image: "assets/categoriespage_photo1.jpg",
                             name: "Smartphones",
                             items: "124 Items",
                           ),
-                          const Spacer(),
+                          //////////////
                           CategoriesPageProductCards(
                             image: "assets/categoriespage_photo2.jpg",
                             name: "Computers",
@@ -101,6 +102,7 @@ class CategoriesPage extends StatelessWidget {
                         ],
                       ),
                       Row(
+                        spacing: 15,
                         children: [
                           CategoriesPageProductCards(
                             image: "assets/categoriespage_photo3.jpg",
@@ -108,7 +110,6 @@ class CategoriesPage extends StatelessWidget {
                             items: "54 Items",
                             imageHeight: 75,
                           ),
-                          const Spacer(),
                           CategoriesPageProductCards(
                             image: "assets/categoriespage_photo4.jpg",
                             name: "Audio & Video",
@@ -117,13 +118,13 @@ class CategoriesPage extends StatelessWidget {
                         ],
                       ),
                       Row(
+                        spacing: 15,
                         children: [
                           CategoriesPageProductCards(
                             image: "assets/categoriespage_photo5.jpg",
                             name: "Accessories",
                             items: "215 Items",
                           ),
-                          const Spacer(),
                           CategoriesPageProductCards(
                             image: "assets/categoriespage_photo6.jpg",
                             name: "Gaming",
